@@ -1,0 +1,1 @@
+[Plant.id](https://plant.id) offers a plant identification service based on machine learning. Once you [obtain the API key](https://web.plant.id/plant-identification-api/), you can try our example code to speed-up the development of your implementation.
