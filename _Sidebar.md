@@ -9,6 +9,7 @@
 [Synchronous identification](https://github.com/Krejdom/plant-id-examples/wiki/Synchronous-identification)
 
 [Usage info](https://github.com/Krejdom/plant-id-examples/wiki/Usage-info)
+
 [Delete identification](https://github.com/Krejdom/plant-id-examples/wiki/Delete-identification)
 
 [(Un)confirm suggestion](https://github.com/Krejdom/plant-id-examples/wiki/Confirm-unconfirm-our-suggestion)
