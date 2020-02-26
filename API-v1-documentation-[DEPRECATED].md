@@ -4,7 +4,7 @@
 ## Identification
 ```https://api.plant.id/identify```
 
-Sends plant photos to our backend, queues the request, and returns its identification.
+Sends plant photos to our back end, queues the request, and returns its identification.
 
 ### Request
 There are two required parameters:
