@@ -1,4 +1,4 @@
-[HOME](https://github.com/Krejdom/plant-id-examples/wiki/Plant.id-API-v2-Documentation)
+[HOME](https://github.com/Krejdom/plant-id-examples/wiki)
 
 [API key](https://web.plant.id/plant-identification-api/)
 
