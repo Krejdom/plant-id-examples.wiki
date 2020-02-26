@@ -14,3 +14,4 @@
 
 [(Un)confirm suggestion](https://github.com/Krejdom/plant-id-examples/wiki/Confirm-unconfirm-our-suggestion)
 
+[API v1 documentation \[DEPRECATED\]](https://github.com/Krejdom/plant-id-examples/wiki/API-v1-documentation-%5BDEPRECATED%5D)
