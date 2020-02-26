@@ -8,8 +8,8 @@
 
 [Synchronous identification](https://github.com/Krejdom/plant-id-examples/wiki/Synchronous-identification)
 
-[(Un)Confirm suggestion](https://github.com/Krejdom/plant-id-examples/wiki/Confirm-unconfirm-our-suggestion)
-
+[Usage info](https://github.com/Krejdom/plant-id-examples/wiki/Usage-info)
 [Delete identification](https://github.com/Krejdom/plant-id-examples/wiki/Delete-identification)
 
-[Usage info](https://github.com/Krejdom/plant-id-examples/wiki/Usage-info)
+[(Un)confirm suggestion](https://github.com/Krejdom/plant-id-examples/wiki/Confirm-unconfirm-our-suggestion)
+
