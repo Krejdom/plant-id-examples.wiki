@@ -1,4 +1,5 @@
 There are two options how to send identification request - synchronously or asynchronously.
+
 _For your production use we recommend the asynchronous option._
 
 ## Synchronous identification
@@ -35,7 +36,7 @@ The result contains a list of suggestions of possible plant species (taxons). Ea
 - `common_names` - list of common names of the plant (if available)
 - `url` - link to Wikipedia or Google
 - `probability` - certainty level that suggested plant is the one from the photo
-- `similar_images` - representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `modifiers` list of the request.)
+- `similar_images` - representative images of the identified species carefully selected by the model, so it resembles the input image (Similar images are included in the result only if you add the value `similar_image` in the `parameters` list of the request.)
 - `confirmed` - confirmation status
 - ...
 
