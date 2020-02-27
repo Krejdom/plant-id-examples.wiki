@@ -22,7 +22,9 @@ Optional parameters:
 
 ## Get identification result
 ```https://api.plant.id/v2/get_identification_result/ID```
+
 ```https://api.plant.id/v2/get_identification_result/custom_id/CUSTOM_ID```
+
 Check whether identification with given `ID` (or your `CUSTOM_ID`) has been already proceeded and returns its result.
 
 Parameters:
