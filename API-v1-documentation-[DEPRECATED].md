@@ -2,7 +2,7 @@
 
 # API reference
 ## Identification
-```https://api.plant.id/identify```
+```https://api.plant.id/v1/identify```
 
 Sends plant photos to our back end, queues the request, and returns its identification.
 
@@ -13,14 +13,11 @@ There are two required parameters:
 
 The list of optional parameters:
 - `custom_id` - identifier you can set for your purpose
-<!--- `custom_url` - backlink, your web representation of this identification-->
 - `callback_url` - URL where we POST results after identification is completed
 - `latitude` - geographic coordinate (float)
 - `longitude` - geographic coordinate (float)
-- `parameters` - list of strings which specify the speed & accuracy of the identification (`crops_simple`, `crops_fast` - default, `crops_medium`) or allows displaying of similar images (`similar_images`) -> **If you want to get similar images in the response, you must include item `similar_images` here.
+- `parameters` - list of strings which specify the speed & accuracy of the identification (`crops_simple`, `crops_fast` - default, `crops_medium`) or allows displaying of similar images (`similar_images`) -> **If you want to get similar images in the response, you must include item `similar_images` here.**
 - `date` - time in milliseconds (int)
-<!--- `week` - week in year (int)-->
-<!--- `usage_info` - info about API usage and limits, e. g. how many identifications letf (bool)-->
 - `wait_for_identification` - allow to wait some time for identification to finish (and avoid check_identifications call). If the parameter is numerical, it is interpreted as maximal waiting time in seconds (max. 20 s). (bool, float, int)
 - `lang` - language code ([ISO 639-1](https://en.m.wikipedia.org/wiki/List_of_ISO_639-1_codes)) used for common names and URLs of plants (default "en")
 
@@ -64,7 +61,7 @@ Record example:
 ```
 
 ## Check
-```https://api.plant.id/check_identifications```
+```https://api.plant.id/v1/check_identifications```
 
 Checks if identifications with given ids have been already proceeded and eventually returns their result.
 
@@ -87,7 +84,7 @@ You get a list with info about your identifications with given ids. Apart from g
 - `countable` - whether the identification meets the required properties to be countable according to SLA
 
 ## Delete
-```https://api.plant.id/delete/IDENTIFICATION_ID```
+```https://api.plant.id/v1/delete/IDENTIFICATION_ID```
 
 Delete identification with `IDENTIFICATION_ID`.
 
@@ -96,7 +93,7 @@ There is one required parameter:
 - **`key`**- your [API key](https://web.plant.id/plant-identification-api/)
 
 ## Confirm
-```https://api.plant.id/confirm/SUGGESTION_ID```
+```https://api.plant.id/v1/confirm/SUGGESTION_ID```
 
 Confirm suggestion with `SUGGESTION_ID` and unconfirm all others. Use when your plant matches our identification.
 
@@ -105,7 +102,7 @@ There is one required parameter:
 - **`key`**- your [API key](https://web.plant.id/plant-identification-api/)
 
 ## Unconfirm
-```https://api.plant.id/unconfirm/SUGGESTION_ID```
+```https://api.plant.id/v1/unconfirm/SUGGESTION_ID```
 
 Unconfirm previously confirmed suggestion with `SUGGESTION_ID`.
 
@@ -114,7 +111,7 @@ There is one required parameter:
 - **`key`**- your [API key](https://web.plant.id/plant-identification-api/)
 
 ## Usage info
-```https://api.plant.id/usage_info```
+```https://api.plant.id/v1/usage_info```
 Get stats about your API key limits and usage.
 
 ### Request
@@ -143,7 +140,7 @@ Example output:
 ```
 
 ## Plant info
-```https://api.plant.id/plant_info```
+```https://api.plant.id/v1/plant_info```
 Get the list of plants known by model.
 
 ### Request
