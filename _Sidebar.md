@@ -1,17 +1,19 @@
-[HOME](https://github.com/Krejdom/plant-id-examples/wiki)
+[HOME](https://github.com/Plant-id/Plant-id-API/wiki)
 
-[API key](https://web.plant.id/plant-identification-api/)
+---
 
-[Authentication](https://github.com/Krejdom/plant-id-examples/wiki/Authentication)
+[Authentication](https://github.com/Plant-id/Plant-id-API/wiki/Authentication)
 
-[Asynchronous identification](https://github.com/Krejdom/plant-id-examples/wiki/Asynchronous-identification)
+[Asynchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Asynchronous-identification)
 
-[Synchronous identification](https://github.com/Krejdom/plant-id-examples/wiki/Synchronous-identification)
+[Synchronous identification](https://github.com/Plant-id/Plant-id-API/wiki/Synchronous-identification)
 
-[Usage info](https://github.com/Krejdom/plant-id-examples/wiki/Usage-info)
+[Usage info](https://github.com/Plant-id/Plant-id-API/wiki/Usage-info)
 
-[Delete identification](https://github.com/Krejdom/plant-id-examples/wiki/Delete-identification)
+[Delete identification](https://github.com/Plant-id/Plant-id-API/wiki/Delete-identification)
 
-[(Un)confirm suggestion](https://github.com/Krejdom/plant-id-examples/wiki/Confirm-unconfirm-our-suggestion)
+[(Un)confirm suggestion](https://github.com/Plant-id/Plant-id-API/wiki/Confirm-or-unconfirm-our-suggestion)
 
-[API v1 documentation \[DEPRECATED\]](https://github.com/Krejdom/plant-id-examples/wiki/API-v1-documentation-%5BDEPRECATED%5D)
+---
+
+[API v1 documentation \[DEPRECATED\]](https://github.com/Plant-id/Plant-id-API/wiki/API-v1-documentation-%5BDEPRECATED%5D)
